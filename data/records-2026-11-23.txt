@@ -83,3 +83,402 @@ J|T|MAURER|Komorebi|Boisha Germany|12"|£12.99||https://www.juno.co.uk/products/
 J|T|JAYE / CAMO / TELICHO / MALAUVA|First Cuts Vol 1|Drei Vinyl Spain|12"|£12.99||https://www.juno.co.uk/products/jaye-camo-telicho-malauva-first-cuts-vol-1-vinyl/1186655-01/
 J|D|STEAL VYBE feat JOI CARDWELL|Wanderlust|Seasons Limited US|12"|£13.99||https://www.juno.co.uk/products/steal-vybe-joi-cardwell-wanderlust-vinyl/1194527-01/
 J|E|NULLPTR|City Of Tomorrow|Who Is Paula Germany|12"|£18.99||https://www.juno.co.uk/products/nullptr-city-of-tomorrow-vinyl/1194030-01/
+R|T|214|Lyle At Dawn|Frustrated Funk (FR031)||£13.17|Out of stock|https://www.redeyerecords.co.uk/vinyl/64420-fr031-214-lyle-at-dawn/
+R|T|A.b.u.303|Anatolism EP|Paryìa (PARYIA001)||£13.07|Preorder · 29 Jan|https://www.redeyerecords.co.uk/vinyl/139331-paryia001-a-b-u-303-anatolism-ep/
+R|T|Agostino Casillo|Night Mechanics EP|Eya Records (EYA034)||£14.26|Preorder · 30 Dec|https://www.redeyerecords.co.uk/vinyl/203575-eya034-agostino-casillo-night-mechanics-ep/
+R|T|Alan Fitzpatrick / Reset Robot|HYBRD Vol 1|We Are The Brave (HYBRDV001)||£12.46|Preorder · 27 Dec|https://www.redeyerecords.co.uk/vinyl/203526-hybrdv001-alan-fitzpatrick-reset-robot-hybrd-hybrd-vol-1/
+R|T|Aleqs Notal|High Rise|Industrial Light (IL009)||£11.79|Preorder · 30 Dec|https://www.redeyerecords.co.uk/vinyl/203576-il009-aleqs-notal-high-rise/
+R|T|Anah & Ginno|Inception EP|Spektra (SPKTR001)||£12.49|Preorder · 25 Dec|https://www.redeyerecords.co.uk/vinyl/203416-spktr001-anah-and-ginno-inception-ep/
+R|T|ANNE|The Memory That Never Existed|Mutual Rytm (MR-050)||£27.13|Preorder · 11 Dec|https://www.redeyerecords.co.uk/vinyl/203425-mr-050-anne-the-memory-that-never-existed/
+R|T|APHEX TWIN|Drukqs|Warp Records (WARPLP92R)|4x12"|£43.68|In stock|https://www.redeyerecords.co.uk/vinyl/199467-warplp92r-aphex-twin-drukqs-4x12/
+R|T|Aphex Twin|Selected Ambient Works Volume II (Expanded Edition)|Warp Records (WARPLP21R)|4xLP|£54.60|In stock|https://www.redeyerecords.co.uk/vinyl/174767-warplp21r-aphex-twin-selected-ambient-works-volume-ii-expanded-edition-black-4lp-vinyl-in-polylined-inner-sleeves-in-foil-blocked-wide-spine-outer-sleeve-fold-out-poster-and-sticker-insert/
+R|T|ATLAS-E|Ancient Electronic Plaza|Digitalo Enterprises (DENT-009)||£7.91|In stock|https://www.redeyerecords.co.uk/vinyl/99017-dent-009-atlas-e-ancient-electronic-plaza/
+R|T|Beltrac|Afterimage|Niobe (NIO02)||£15.26|Preorder · 18 Dec|https://www.redeyerecords.co.uk/vinyl/203471-nio02-beltrac-afterimage/
+R|T|Big Hands, Nothus, Soreab|Marmo II|Baroquesunburst & Xcpt (XBSUN002)||£10.92|In stock|https://www.redeyerecords.co.uk/vinyl/203168-xbsun002-big-hands-nothus-soreab-marmo-ii/
+R|T|Biorc|Exuvia|Affrenta (AFF006)||£13.27|Preorder · 25 Dec|https://www.redeyerecords.co.uk/vinyl/203428-aff006-biorc-exuvia/
+R|T|Boards Of Canada|Title Inferno - Black Vinyl|Warp Records (WARPLP496)||£27.46|In stock|https://www.redeyerecords.co.uk/vinyl/196490-warplp496-boards-of-canada-title-inferno-black-vinyl/
+R|T|Bohdan|Originem|Special Species Records (SSR035)||£19.94|Preorder · 11 Dec|https://www.redeyerecords.co.uk/vinyl/185306-ssr035-bohdan-originem/
+R|T|Buttoncasters Feat. Jimi Tenor / Jimi Tenor & Kabukabu Meets DJ Sotofett|Dose Of K7 / Fujitronic (Rhytmadness Dub)|Resonance Of Dub (RDUB-702)||£5.82|In stock|https://www.redeyerecords.co.uk/vinyl/202743-rdub-702-buttoncasters-feat-jimi-tenor-jimi-tenor-and-kabukabu-meets-dj-sotofett-dose-of-k7-fujitronic-rhytmadness-dub/
+R|T|Böhm|Sum Of Everything|The Rose Island (TRI008)||£13.26|Preorder · 4 Dec|https://www.redeyerecords.co.uk/vinyl/203007-tri008-b%C3%B6hm-sum-of-everything/
+R|T|C.I.S.C.O / Muri / Martim Tonic / Little Freak / C4STRO|Assemblage V.A. 001|Minimalistas Records (ASSEMBLAGE001)||£11.83|Out of stock|https://www.redeyerecords.co.uk/vinyl/200314-assemblage001-c-i-s-c-o-muri-martim-tonic-little-freak-c4stro-assemblage-v-a-001/
+R|T|Cachou|Continuum Hivernal|C-World Sound (CACHOU-001)||£15.58|In stock|https://www.redeyerecords.co.uk/vinyl/202342-cachou-001-cachou-continuum-hivernal/
+R|T|Cardinal & Nun|Scars|L.i.e.s. (LIES-217)||£27.61|Preorder · 25 Dec|https://www.redeyerecords.co.uk/vinyl/203457-lies-217-cardinal-and-nun-scars/
+R|T|Cardinal And Nun|Worn Down|Do The Raw (DTRWX001)||£15.01|Preorder · 25 Dec|https://www.redeyerecords.co.uk/vinyl/203431-dtrwx001-cardinal-and-nun-worn-down/
+R|T|Carré & Danny Goliger|Up Too Late|Fast At Work (FAW004)||£12.97|Preorder · 4 Dec|https://www.redeyerecords.co.uk/vinyl/187810-faw004-carr%C3%A9-and-danny-goliger-up-too-late/
+R|T|Chaou.B|Party Boy|Stranger Pulse (SP002)||£15.13|In stock|https://www.redeyerecords.co.uk/vinyl/202381-sp002-chaou-b-party-boy/
+R|T|Chloé|Shape Of The Unknown|Lumière Noire (LN050LP)||£33.82|In stock|https://www.redeyerecords.co.uk/vinyl/201476-ln050lp-chlo%C3%A9-shape-of-the-unknown/
+R|T|Claudio Mate|? (Ten)|Ottagono Design Of Music (CMR001JP)||£13.07|Preorder · 12 Dec|https://www.redeyerecords.co.uk/vinyl/203535-cmr001jp-claudio-mate-?-ten/
+R|T|Conflux Coldwell|Echolalia|Bulletdodge (BDREC034)||£29.62|In stock|https://www.redeyerecords.co.uk/vinyl/202801-bdrec034-conflux-coldwell-echolalia/
+R|T|Conrad Van Orton|Know How||Key Vinyl (KEY055)|£11.04|Out of stock|https://www.redeyerecords.co.uk/vinyl/201151-key055-conrad-van-orton-know-how/
+R|T|Convextion|Catenary EP|Syncrophone (SYNCRO77)||£13.85|Preorder · 30 Dec|https://www.redeyerecords.co.uk/vinyl/203570-syncro77-convextion-catenary-ep/
+R|T|Dani Labb / DOTT|Not Normal 2|Not Normal (NN002)||£12.50|Preorder · 27 Dec|https://www.redeyerecords.co.uk/vinyl/203536-nn002-dani-labb-dott-not-normal-2/
+R|T|Daniel Avery|He Walked Until He Couldn't / Isolation|Delta Park (DELTA002T)||£15.63|Preorder · 30 Dec|https://www.redeyerecords.co.uk/vinyl/203568-delta002t-daniel-avery-he-walked-until-he-couldnt-isolation/
+R|T|Dave MNLTH|Custom Groove Set|Weme Records (WEME097)||£25.54|Preorder · 14 Dec|https://www.redeyerecords.co.uk/vinyl/203479-weme097-dave-mnlth-custom-groove-set/
+R|T|Dave MNLTH|Plastic People|Weme Records (WEME096)||£15.23|Preorder · 14 Dec|https://www.redeyerecords.co.uk/vinyl/203480-weme096-dave-mnlth-plastic-people/
+R|T|Dax J|Imperial Propaganda EP|Monnom Black (MONNOM005)||£12.35|Preorder · 8 Jan|https://www.redeyerecords.co.uk/vinyl/61941-monnom005-dax-j-imperial-propaganda-ep/
+R|T|Deadmau5|At Play In The USA Vol 1|Play Records (PLAYLP007TC)||£29.62|Preorder · 27 Dec|https://www.redeyerecords.co.uk/vinyl/203525-playlp007tc-deadmau5-at-play-in-the-usa-vol-1/
+R|T|DeeAitch|Chiroptera EP|Fib Records (FIB005)||£14.38|In stock|https://www.redeyerecords.co.uk/vinyl/202470-fib005-deeaitch-chiroptera-ep/
+R|T|Dellarge|Futuro Futuro|L.i.e.s. (LIES-232)||£27.61|Preorder · 25 Dec|https://www.redeyerecords.co.uk/vinyl/203458-lies-232-dellarge-futuro-futuro/
+R|T|DeWaal|WGD 12013|We're Going Deep (WGD12013)||£11.80|Preorder · 25 Dec|https://www.redeyerecords.co.uk/vinyl/203419-wgd12013-dewaal-wgd-12013/
+R|T|DFXRADIO|Hasting Street EP|Rawax Motor City Edition (RMCE034)||£13.19|Preorder · 25 Dec|https://www.redeyerecords.co.uk/vinyl/203450-rmce034-dfxradio-hasting-street-ep/
+R|T|DHÆÜR|BIN009 (W/ Rene Wise Remix)|Binär (BIN009)||£10.44|Preorder · 27 Dec|https://www.redeyerecords.co.uk/vinyl/203554-bin009-dh%C3%A6%C3%BCr-bin009-w-rene-wise-remix/
+R|T|DJ Girl|Why Side With The Underdogs?|Ultralow (ULTRALOW002)||£13.71|In stock|https://www.redeyerecords.co.uk/vinyl/201466-ultralow002-dj-girl-why-side-with-the-underdogs?/
+R|T|Donato Dozzy & Nuel|The Aquaplano Sessions|Spectrum Spools (SP033LPBLACK)|2x12"|£26.50|Preorder · 27 Dec|https://www.redeyerecords.co.uk/vinyl/203531-sp033lpblack-donato-dozzy-and-nuel-the-aquaplano-sessions-2x12-black-vinyl-gatefold-sleeve/
+R|T|Donato Dozzy & Nuel|The Aquaplano Sessions (Crystal Clear Vinyl, Gatefold)|Spectrum Spools (SP033LPX)|2x12"|£28.06|Preorder · 27 Dec|https://www.redeyerecords.co.uk/vinyl/203530-sp033lpx-donato-dozzy-and-nuel-the-aquaplano-sessions-2x12-crystal-clear-vinyl-gatefold/
+R|T|Ekowmania|Dr. Afrodub|Ronet Records (RONET-008)||£11.83|In stock|https://www.redeyerecords.co.uk/vinyl/202749-ronet-008-ekowmania-dr-afrodub/
+R|T|Fabio Alampi|Viet EP|High Mist (HM001)||£14.53|Preorder · 15 Dec|https://www.redeyerecords.co.uk/vinyl/203593-hm001-fabio-alampi-viet-ep/
+R|T|Fennesz|Endless Summer|Editions Mego (EMEGO135V)||£26.52|Preorder · 19 Feb|https://www.redeyerecords.co.uk/vinyl/142501-emego135v-fennesz-endless-summer/
+R|T|Feudo|FACERE EP|Empreinte Records (EMP002)||£13.48|Preorder · 27 Dec|https://www.redeyerecords.co.uk/vinyl/203524-emp002-feudo-facere-ep/
+R|T|Fireground|Smile As One|Ilian Tape (IT072)||£11.13|Preorder · 11 Dec|https://www.redeyerecords.co.uk/vinyl/185332-it072-fireground-smile-as-one/
+R|T|FIX|Flash|Rawax (RX9)||£12.90|Preorder · 18 Dec|https://www.redeyerecords.co.uk/vinyl/172756-rx9-fix-flash/
+R|T|Ford Proco|Autocons|Tecnologías Elementales (TE003)||£18.36|Preorder · 18 Dec|https://www.redeyerecords.co.uk/vinyl/203523-te003-ford-proco-autocons/
+R|T|French II|Cenobite|Klick (KLICK001)||£15.23|Preorder · 26 Dec|https://www.redeyerecords.co.uk/vinyl/203481-klick001-french-ii-cenobite/
+R|T|Furz|Rave Adventure EP|Partisan (PTN029)||£13.45|Preorder · 25 Dec|https://www.redeyerecords.co.uk/vinyl/203413-ptn029-furz-rave-adventure-ep/
+R|T|Gigi Galaxy|Interview With An Alien|Det 313 (DET313E)||£15.23|Preorder · 4 Dec|https://www.redeyerecords.co.uk/vinyl/160534-det313e-gigi-galaxy-interview-with-an-alien/
+R|T|Gilles Bock|The Void|Diffuse Reality (TB007)||£16.84|Preorder · 25 Dec|https://www.redeyerecords.co.uk/vinyl/203434-tb007-gilles-bock-the-void/
+R|T|Greville|Punkisms|Mad Habitat (MADHAB15)||£12.00|In stock|https://www.redeyerecords.co.uk/vinyl/203150-madhab15-greville-punkisms/
+R|T|Helena Hauff|Multiply Your Absurdities|Tresor (TRESOR372)||£11.22|In stock|https://www.redeyerecords.co.uk/vinyl/177207-tresor372-helena-hauff-multiply-your-absurdities/
+R|T|HPIN + Goyle|Peacekeeper|Solitary Works (SOWO002)||£16.52|In stock|https://www.redeyerecords.co.uk/vinyl/202490-sowo002-hpin-goyle-peacekeeper/
+R|T|Il Bosco|The Manctalo EP|Wrong Era (WE025)||£13.19|Preorder · 27 Dec|https://www.redeyerecords.co.uk/vinyl/203539-we025-il-bosco-the-manctalo-ep/
+R|T|Introversion|CROWD010: Ghost Rockets|Crowd (CROWD010)||£15.90|Preorder · 4 Dec|https://www.redeyerecords.co.uk/vinyl/188969-crowd010-introversion-crowd010-ghost-rockets/
+R|T|J.S. Zeiter|Modulation EP|Transmissions (TRANSMISSIONS01)||£13.17|Out of stock|https://www.redeyerecords.co.uk/vinyl/200430-transmissions01-j-s-zeiter-modulation-ep/
+R|T|JAHA|Dusk Era|Ante-Rasa Records (RASA09)||£15.54|Preorder · 4 Dec|https://www.redeyerecords.co.uk/vinyl/203506-rasa09-jaha-dusk-era/
+R|T|Jesse Rae|The Flesher|Pace Yourself (PACE007)|2x12"|£28.06|In stock|https://www.redeyerecords.co.uk/vinyl/197942-pace007-jesse-rae-the-flesher-2x12/
+R|T|JS Zeiter|Accelerate EP|Syncrophone (SYNCRO74)||£13.88|Preorder · 11 Dec|https://www.redeyerecords.co.uk/vinyl/198240-syncro74-js-zeiter-accelerate-ep/
+R|T|Juan Atkins|Martians At Work EP|Partout (PARTOUT4-01)||£13.45|Preorder · 19 Feb|https://www.redeyerecords.co.uk/vinyl/111103-partout4-01-juan-atkins-martians-at-work-ep/
+R|T|K Wata|Give U Space|Short Span (SHORT-11)|2x12"|£27.44|In stock|https://www.redeyerecords.co.uk/vinyl/196440-short-11-k-wata-give-u-space-2x12/
+R|T|Kashawar|White Series #5 EP|Subject To Restriction Discs (STRW-V)||£12.01|Preorder · 30 Dec|https://www.redeyerecords.co.uk/vinyl/203566-strw-v-kashawar-white-series-5-ep/
+R|T|Kerrie|Pressure Signal|Blueprint (BP090)||£12.80|Preorder · 4 Dec|https://www.redeyerecords.co.uk/vinyl/201651-bp090-kerrie-pressure-signal/
+R|T|Konduku|Epe / Spiracle|Nous Klaer Audio (NOUS053)||£13.86|In stock|https://www.redeyerecords.co.uk/vinyl/202530-nous053-konduku-epe-spiracle/
+R|T|Lacchesi|Allo Maman Bobo|Mama Told Ya (MTY016)||£26.94|Out of stock|https://www.redeyerecords.co.uk/vinyl/200954-mty016-lacchesi-allo-maman-bobo/
+R|T|Lara Lynne|ASC - EP2|A Strange Child (ASC02)||£11.14|Preorder · 26 Dec|https://www.redeyerecords.co.uk/vinyl/203475-asc02-lara-lynne-asc-ep2/
+R|T|Larry Heard|Night Images (Swayzak Remixes)|Alleviated (ML2248)||£13.19|Preorder · 27 Dec|https://www.redeyerecords.co.uk/vinyl/203529-ml2248-larry-heard-night-images-swayzak-remixes/
+R|T|Lerosa|Facing Your Enemy|Floodplain (FLOOD003)||£12.93|In stock|https://www.redeyerecords.co.uk/vinyl/202773-flood003-lerosa-facing-your-enemy/
+R|T|Locked Club|PZDC|Ones And Zeros (OAZ010LP)|2x12"|£25.57|In stock|https://www.redeyerecords.co.uk/vinyl/200691-oaz010lp-locked-club-pzdc-2x12/
+R|T|Lorenzo Raganzini|Unum|111 Records (111R001)||£12.36|Preorder · 26 Dec|https://www.redeyerecords.co.uk/vinyl/203478-111r001-lorenzo-raganzini-unum/
+R|T|Ma Haiping|Chang'e-4|E-Fruity (E-FRUITY-001)||£25.54|In stock|https://www.redeyerecords.co.uk/vinyl/202345-e-fruity-001-ma-haiping-change-4/
+R|T|Marsh|Little Darling Remixes|Spectrum (SPCTRM038O)||£13.24|Preorder · 18 Dec|https://www.redeyerecords.co.uk/vinyl/203527-spctrm038o-marsh-little-darling-remixes/
+R|T|Mayan|We Are At Deuce|999 Goosebumps (GSB04)||£15.54|Preorder · 26 Dec|https://www.redeyerecords.co.uk/vinyl/203500-gsb04-mayan-we-are-at-deuce/
+R|T|Moodrich, UrbnMowgli, Lai Raw, Rieke 1312|Emotional Voyage VAX|Emotional Voyage (EVR017)||£14.44|Preorder · 11 Dec|https://www.redeyerecords.co.uk/vinyl/203502-evr017-moodrich-urbnmowgli-lai-raw-rieke-1312-emotional-voyage-vax/
+R|T|Moreon|Barki Viral Audios EP|Portia Casseau (PORTIA001)||£13.17|Preorder · 4 Dec|https://www.redeyerecords.co.uk/vinyl/198888-portia001-moreon-barki-viral-audios-ep/
+R|T|Nathan Melja|108|Sentaku (SENTAKU010)||£13.63|In stock|https://www.redeyerecords.co.uk/vinyl/201704-sentaku010-nathan-melja-108/
+R|T|Npoint_O|Control Rhythm|Lengua Materna (LENGUA002)||£13.75|Preorder · 4 Dec|https://www.redeyerecords.co.uk/vinyl/203508-lengua002-npoint_o-control-rhythm/
+R|T|Npoint_O|Voyage|Lengua Materna (LENGUA001)||£13.75|Preorder · 4 Dec|https://www.redeyerecords.co.uk/vinyl/203509-lengua001-npoint_o-voyage/
+R|T|OXIA|DOMINO (BLACK VINYL REPRESS)|Armada (ARMNWSV020B)||£15.86|Preorder · 27 Dec|https://www.redeyerecords.co.uk/vinyl/203528-armnwsv020b-oxia-domino-black-vinyl-repress/
+R|T|Pascal Hetzel|DBX003|.defaultbox (DBX003)||£12.50|Out of stock|https://www.redeyerecords.co.uk/vinyl/202687-dbx003-pascal-hetzel-dbx003/
+R|T|Pdqb|CONTACT IMMINENT|Synaptic Cliffs (SC036)||£15.94|Out of stock|https://www.redeyerecords.co.uk/vinyl/201738-sc036-pdqb-contact-imminent/
+R|T|PI & Beqa|Two Sides EP|Yoki Tomo Records (YOTO003)||£12.50|Preorder · 26 Dec|https://www.redeyerecords.co.uk/vinyl/203505-yoto003-pi-and-beqa-two-sides-ep/
+R|T|PULI X APIENTO|PASEO|Cinnamon Disc (CD-003)||£29.00|In stock|https://www.redeyerecords.co.uk/vinyl/202725-cd-003-puli-x-apiento-paseo/
+R|T|Rod Modell|Captagon|Tresor (TRESOR312)|2xLP|£23.85|In stock|https://www.redeyerecords.co.uk/vinyl/109770-tresor312-rod-modell-captagon-2-x-lp/
+R|T|Rodrigue Darbon|Sweet Dreams EP|Wave Witnesses (WW03)||£13.66|Preorder · 18 Dec|https://www.redeyerecords.co.uk/vinyl/203518-ww03-rodrigue-darbon-sweet-dreams-ep/
+R|T|RONNY NYHEIM|Multisensory Integration|Psypal (PAL-1)||£7.91|In stock|https://www.redeyerecords.co.uk/vinyl/102472-pal-1-ronny-nyheim-multisensory-integration/
+R|T|Satoshi Tomiie|12B-Dub Pt.4|Phonogramme (PHONOGRAMME89)||£13.85|Preorder · 30 Dec|https://www.redeyerecords.co.uk/vinyl/203587-phonogramme89-satoshi-tomiie-12b-dub-pt-4/
+R|T|Seekers|Parallel Index EP|Seekers (SKR013)||£16.53|Preorder · 26 Dec|https://www.redeyerecords.co.uk/vinyl/203476-skr013-seekers-parallel-index-ep/
+R|T|Sensible Soccers|Camminando di Notte|8mm Records (8MM075LP)||£21.24|In stock|https://www.redeyerecords.co.uk/vinyl/201599-8mm075lp-sensible-soccers-camminando-di-notte/
+R|T|Skee Mask|Peacemanagement|Ilian Tape (ISS013)||£11.14|Preorder · 24 Dec|https://www.redeyerecords.co.uk/vinyl/203378-iss013-skee-mask-peacemanagement/
+R|T|STABLO|No. 9993|Stablo (STABLO9993)||£13.74|Preorder · 26 Dec|https://www.redeyerecords.co.uk/vinyl/203494-stablo9993-stablo-no-9993/
+R|T|Steel-Belted Pirate, Vortex Vs Unison|DARD001|Dancearound Records (DARD001)||£13.54|Preorder · 26 Dec|https://www.redeyerecords.co.uk/vinyl/203470-dard001-steel-belted-pirate-vortex-vs-unison-dard001/
+R|T|Substance & Vainqueur|Libration|Scion Versions (54723)||£11.79|Out of stock|https://www.redeyerecords.co.uk/vinyl/193098-54723-substance-and-vainqueur-libration/
+R|T|Substance & Vainqueur|Reverberation|Scion Versions (52965)||£11.79|In stock|https://www.redeyerecords.co.uk/vinyl/193097-52965-substance-and-vainqueur-reverberation/
+R|T|Substance & Vainqueur|Surface|Scion Versions (52312)||£11.79|Out of stock|https://www.redeyerecords.co.uk/vinyl/193096-52312-substance-and-vainqueur-surface/
+R|T|Sylve|Sens Sens|On Board Music (OB-M16)||£13.17|In stock|https://www.redeyerecords.co.uk/vinyl/202816-ob-m16-sylve-sens-sens/
+R|T|Tabula|Hear With Me EP|Seventh Sign Recordings (7SR040)||£13.17|In stock|https://www.redeyerecords.co.uk/vinyl/201414-7sr040-tabula-hear-with-me-ep/
+R|T|TECH-DROPPERS|Tech-Droppers Vol. 1|Wania (WANIA-TD-1)||£7.91|In stock|https://www.redeyerecords.co.uk/vinyl/97040-wania-td-1-tech-droppers-tech-droppers-vol-1/
+R|T|The Gherkin Jerks|1990 EP|Alleviated (ML2305)||£13.17|In stock|https://www.redeyerecords.co.uk/vinyl/40451-ml2305-the-gherkin-jerks-1990-ep/
+R|T|Tim Xavier & D-Knox|Soul Kraft|Facetoface (FIIFV023)||£14.96|Out of stock|https://www.redeyerecords.co.uk/vinyl/200764-fiifv023-tim-xavier-and-d-knox-soul-kraft/
+R|T|Toroa|Toroa|Dubmission Records (DUBM024)||£17.16|Preorder · 30 Dec|https://www.redeyerecords.co.uk/vinyl/203591-dubm024-toroa-toroa/
+R|T|TRANSPAC|Packet Switching EP|Synaptic Cliffs (SC038)||£14.56|In stock|https://www.redeyerecords.co.uk/vinyl/201737-sc038-transpac-packet-switching-ep/
+R|T|Trolley Route|New Visual Order|Dekmantel (DKMNTL-UFO23)||£12.85|In stock|https://www.redeyerecords.co.uk/vinyl/201540-dkmntl-ufo23-trolley-route-new-visual-order/
+R|T|Umberto|UMBERTO Vs AKAI MPC SAMPLE|320kb Music (FUCKU5)||£11.81|Preorder · 26 Dec|https://www.redeyerecords.co.uk/vinyl/203503-fucku5-umberto-umberto-vs-akai-mpc-sample/
+R|T|V_09|Initial Phase|Alt Dub (AD012)||£15.58|Preorder · 26 Dec|https://www.redeyerecords.co.uk/vinyl/203496-ad012-v_09-initial-phase/
+R|T|VA|DC4 Vol. 3|Drumcode (DC344)||£12.46|Preorder · 4 Dec|https://www.redeyerecords.co.uk/vinyl/197294-dc344-dc4-vol-3-va/
+R|T|VA (Audio Werner, Melina & Jakob Seidensticker, Jozef Conor, Anderson)|Various Aliens III|We R The Aliens (WRTA006)||£12.50|Out of stock|https://www.redeyerecords.co.uk/vinyl/201959-wrta006-va-audio-werner-melina-and-jakob-seidensticker-jozef-conor-anderson-various-aliens-iii/
+R|T|Various|Richard Sen Presents Dream The Dream (UK Techno, Breakbeat And House 1990-1994)|Ransom Note Records (DMFPE01LP)||£21.82|Preorder · 30 Dec|https://www.redeyerecords.co.uk/vinyl/203569-dmfpe01lp-various-richard-sen-presents-dream-the-dream-uk-techno-breakbeat-and-house-1990-1994/
+R|T|Various|Trip 1|Cardinal (CAR009)||£9.16|Out of stock|https://www.redeyerecords.co.uk/vinyl/76541-car009-trip-1-va/
+R|T|Various|FULL CIRCLE|Tokonoma Club (TOK-001)||£33.70|Preorder · 11 Dec|https://www.redeyerecords.co.uk/vinyl/203483-tok-001-various-full-circle-lp/
+R|T|Various Artists|Il Était Une Fois : Le Bien, Le Mal.|Attention Spin! (ATTSPIN003)||£12.49|Preorder · 4 Dec|https://www.redeyerecords.co.uk/vinyl/188052-attspin003-various-artists-il-%C3%A9tait-une-fois-le-bien-le-mal/
+R|T|Various Artists|Still In The Loop|Molekül (MLKL050)||£20.28|Preorder · 4 Dec|https://www.redeyerecords.co.uk/vinyl/200855-mlkl050-various-artists-still-in-the-loop/
+R|T|Various Artists|20 Años. Layered From The Individual|Semantica (SEMANTICA200A)||£24.05|Preorder · 11 Dec|https://www.redeyerecords.co.uk/vinyl/201829-semantica200a-various-artists-20-a%C3%B1os-layered-from-the-individual/
+R|T|Various Artists|Curation Two: D.Dan|The Third Room (T3R023)||£14.41|In stock|https://www.redeyerecords.co.uk/vinyl/199449-t3r023-various-artists-curation-two-d-dan/
+R|T|Various Artists|SK11 10 Years Various Artists|Sk_eleven (SK1110YVA2)||£23.79|Preorder · 11 Dec|https://www.redeyerecords.co.uk/vinyl/203520-sk1110yva2-various-artists-sk11-10-years-various-artists/
+R|T|Various Artists|TERRA|Blue Hour (BLUEHOUR032)||£26.62|Preorder · 4 Dec|https://www.redeyerecords.co.uk/vinyl/187177-bluehour032-various-artists-terra/
+R|T|Various Artists|II001 - VA|Initial Interface (II001)||£12.69|Preorder · 4 Dec|https://www.redeyerecords.co.uk/vinyl/201513-ii001-various-artists-ii001-va/
+R|T|Various Artists|Princess P / Infinite Sonore|Princess P (PRINCESS2)|3x12"|£32.45|In stock|https://www.redeyerecords.co.uk/vinyl/179550-princess2-various-artists-princess-p-infinite-sonore-3x12/
+R|T|Various Artists (Pedro Borlado, Lucho, Jimbo, Renai)|Party Politics|Hear + There Records (HT01)||£13.20|In stock|https://www.redeyerecords.co.uk/vinyl/201195-ht01-various-artists-pedro-borlado-lucho-jimbo-renai-party-politics/
+R|T|Vase|USIQ EP|Dsp Sound (DSP001)||£13.71|In stock|https://www.redeyerecords.co.uk/vinyl/202821-dsp001-vase-usiq-ep/
+R|T|Vid|NRV013|_nrv (NRV013)||£12.46|Out of stock|https://www.redeyerecords.co.uk/vinyl/202800-nrv013-vid-nrv013/
+R|T|Viels|Audio Catalogue 001|Particle Audio (PAC001)||£10.96|Preorder · 4 Dec|https://www.redeyerecords.co.uk/vinyl/197065-pac001-viels-audio-catalogue-001/
+R|T|Voorman|Tension Fit EP|Full Range Motion (FRM04)||£14.54|Preorder · 26 Dec|https://www.redeyerecords.co.uk/vinyl/203482-frm04-voorman-tension-fit-ep/
+R|T|VRIL|KRUX|Delsin (168DSR)||£26.92|In stock|https://www.redeyerecords.co.uk/vinyl/200771-168dsr-vril-krux/
+R|T|Yanamaste|Evil|Mutual Rytm (MR-032)||£11.96|Preorder · 11 Dec|https://www.redeyerecords.co.uk/vinyl/180787-mr-032-yanamaste-evil-%5Bcut-out-sleeve-printed-inner-sleeve%5D/
+H|T|Amotik|Nauasi|Amotik 017|12"|€14||https://hardwax.com/89823/amotik/nauasi/
+H|T|Aöcram|Pulsating Delusions in Crucial Ponderings|Aöcram 007 (Aöcram07)|12"|€18||https://hardwax.com/89879/aocram/pulsating-delusions-in-crucial-ponderings/
+H|T|Bandulu|Running Time|Rawax BX 01|12"|€16||https://hardwax.com/89238/bandulu/running-time/
+H|T|David Heine|Suspended In Time|Weirdmouthrecords 005|12"|€16||https://hardwax.com/89867/david-heine/suspended-in-time/
+H|T|Funk D'Void|No Witnesses / Fembot|Rawax MCE 033|12"|€16||https://hardwax.com/88458/funk-dvoid/no-witnesses-fembot/
+H|T|J.S. Zeiter|Modulation|Transmissions 001|12"|€18||https://hardwax.com/89889/jszeiter/modulation/
+H|T|Kuba Sojka|Parallel Motion|Boomstraat 1818 014|EP|€14.50||https://hardwax.com/29954/kuba-sojka/parallel-motion/
+H|T|Maåsym|Angle45|Lost Verses 007 (LV007)|12"|€17.50||https://hardwax.com/89877/maasym/angle45/
+H|T|Nørbak|Decima|NRBK LP 001 (NRBKLP001)|Do LP|€28||https://hardwax.com/89653/norbak/decima/
+H|T|Regent|North Prism|Monnom Black 044 (MONNOM044)|Do LP|€30||https://hardwax.com/07740/regent/north-prism/
+H|T|Ritzi Lee|Alphasector|Mord BOTLEK001|Do 12"|€27||https://hardwax.com/07930/ritzi-lee/alphasector/
+H|T|Singular Sounds|Riva|Singular Sounds 001|12"|€16||https://hardwax.com/89870/singular-sounds/riva/
+H|T|Slam|35.4 - Activate Remixes|Soma 703|12"|€16||https://hardwax.com/89826/slam/354-activate-remixes/
+H|T|Stephen Brown|Clock-Time|Artless 2163|12"|€13||https://hardwax.com/89887/stephen-brown/clock-time/
+H|T|Sub Basics|Wavelenghts 2|Animalia 021|12"|€20||https://hardwax.com/89838/sub-basics/wavelenghts-2/
+H|T|Tabula|Hear With Me EP|Seventh Sign 040|12"|€18||https://hardwax.com/29964/tabula/hear-with-me-ep/
+H|T|UVB|Kavanah EP|Mord 127 (MORD127)|12"|€14.50||https://hardwax.com/39672/uvb/kavanah-ep/
+H|T|Various Artists|Original Dream|Art Bei Ton Vinyl 01 (ABT-VINYL01)|12"|€20||https://hardwax.com/89691/various-artists/original-dream/
+H|T|Viels|Audio Catalogue 002|Particle Audio 002|12"|€14||https://hardwax.com/89827/viels/audio-catalogue-002/
+C|T|1morning|I'd Rather Be Here Now|Ilian Tape|12"||Out of stock|https://clone.nl/item85532.html
+C|T|Architectural Featuring Blu Aloe|Mirror#1: Ultrawaves|Mirrors|12"||Out of stock|https://clone.nl/item85233.html
+C|T|Haruka|PTC5|Protection|12"||Out of stock|https://clone.nl/item85512.html
+C|T|J.S. Zeiter|Modulation EP|Transmissions|12"|||https://clone.nl/item84642.html
+C|T|Priori|9|Kynant Records|12"|||https://clone.nl/item82234.html
+C|T|Radial|A Cloudless Sky|Fusion of Thought|12"|||https://clone.nl/item85239.html
+C|T|Tabula|Hear With Me EP|Seventh Sign Recordings|12"|||https://clone.nl/item85003.html
+C|T|The Optic Crux / Random XS|Djax-Up-Beats 1990-2005: The Acid Trip EP 3|Delsin|12"|||https://clone.nl/item85409.html
+C|T|Ø (Mika Vainio)|Rontgen|Sahko|12"|||https://clone.nl/item84810.html
+B|T|Bodji|Zibliko||vinyl|||https://bodji.bandcamp.com/album/zibliko
+B|T|CO2 Flow|III||vinyl|||https://ana-sound.bandcamp.com/album/iii
+B|T|Collision|Engraine 09||vinyl|||https://collision-obscur.bandcamp.com/album/engraine-09
+B|T|Echoplex|Activate EP||vinyl|||https://primordialstate.bandcamp.com/album/activate-ep
+B|T|Gene Farris|SO21||vinyl|||https://dbh-music.bandcamp.com/album/so21
+B|T|Humb & Rush|Humb & Rush Vol.1||vinyl|||https://donerbeatrecords.bandcamp.com/album/humb-rush-vol-1
+B|T|Jacob Korn, Mano Le Tough, Marcos Cabral, Jaime Read|Houseville of Skylax||vinyl|||https://deepcutsvinyl.bandcamp.com/album/houseville-of-skylax
+B|T|James Begley|Arc Between||vinyl|||https://radialrecs.bandcamp.com/album/arc-between
+B|T|James Vernon|Vansittart Estate||vinyl|||https://uzmi.bandcamp.com/album/vansittart-estate
+B|T|James Vernon|Tee Hee Hee||vinyl|||https://uzmi.bandcamp.com/album/tee-hee-hee
+B|T|John Heckle aka Head front panel, MZKBX, Luv Jam, Rezkar|Houseville of Skylax II||vinyl|||https://deepcutsvinyl.bandcamp.com/album/houseville-of-skylax-ii
+B|T|Komfortrauschen|King of Bass / Pure Funk||vinyl|||https://komfortrauschen.bandcamp.com/album/king-of-bass-pure-funk
+B|T|Kurilo|Pulse Check EP||vinyl|||https://sevenhillsrecords.bandcamp.com/album/shr011-kurilo-pulse-check-ep
+B|T|L.D.F., Byron the Aquarius|Spiral ep||vinyl|||https://quintessentials.bandcamp.com/album/spiral-ep
+B|T|LUMETIK|RITUAL SUBTERRÁNEO||vinyl|||https://murmurerecords.bandcamp.com/album/ritual-subterr-neo
+B|T|M3lli|Into Space EP [SOUNDCRO03]||vinyl|||https://soundcrossing.bandcamp.com/album/into-space-ep-soundcro03
+B|T|maukook|PLAY062 - TOURNESOL||vinyl|||https://djplaystation.bandcamp.com/album/play062-tournesol
+B|T|Maus & Stolle|RX-MS-01||vinyl|||https://dbh-music.bandcamp.com/album/rx-ms-01
+B|T|Michael Melchner|No Light Below||vinyl|||https://omegamen666.bandcamp.com/album/no-light-below
+B|T|Money House Club|AEERHH||vinyl|||https://uzmi.bandcamp.com/album/aeerhh
+B|T|Money House Club|Fade 5||vinyl|||https://uzmi.bandcamp.com/album/fade-5
+B|T|Munir Nadir|22247012||vinyl|||https://22recordings.bandcamp.com/album/22247012-munir-nadir
+B|T|Mystica Tribe Meets Scopeotaku|MTMS2||vinyl|||https://silentes.bandcamp.com/album/mtms2
+B|T|Omid 16B|Triggered Memories 2||vinyl|||https://omid16b.bandcamp.com/album/triggered-memories-2-2
+B|T|Photons|LUCIDE||vinyl|||https://photonsparis.bandcamp.com/album/lucide
+B|T|Randstad|A View From Your Perspective EP||vinyl|||https://ferma.bandcamp.com/album/a-view-from-your-perspective-ep
+B|T|Rick Silver|Finding Spaces||vinyl|||https://uzmi.bandcamp.com/album/finding-spaces
+B|T|Rick Silver|Strawberry Avenue||vinyl|||https://uzmi.bandcamp.com/album/strawberry-avenue
+B|T|riko|CEPX004 / Backside||vinyl|||https://cep-records.bandcamp.com/album/cepx004-backside
+B|T|Skee Mask|ISS013 - Peacemanagement||vinyl|||https://iliantape.bandcamp.com/album/iss013-peacemanagement
+B|T|Slam|Origins EP||vinyl|||https://slam-djs.bandcamp.com/album/origins-ep
+B|T|TELTSCHIK|RED||vinyl|||https://teltschik.bandcamp.com/album/red
+B|T|Toru Katsuta|Securing The Trajectory||vinyl|||https://modwerks.bandcamp.com/album/securing-the-trajectory
+B|T|UZ MI|VA1||vinyl|||https://uzmi.bandcamp.com/album/va1
+B|T|Various Artists|Veil Of Echoes Bundle||vinyl|||https://sublunarrecords.bandcamp.com/album/veil-of-echoes-bundle
+B|T|Venetia|Mio Diaries Part I [MIO001]||vinyl|||https://miomusikk.bandcamp.com/album/mio-diaries-part-i-mio001
+B|T|Voorman|Tension Fit EP||vinyl|||https://fullrangemotion.bandcamp.com/album/tension-fit-ep
+H|M|Jasmin|Concrete Summer|Fabric Originals 049|12"|€17||https://hardwax.com/89849/jasmin/concrete-summer/
+H|M|Konduku|Epe / Spiracle|Nous'klaer Audio 053|12"|€19||https://hardwax.com/42057/konduku/epe-spiracle/
+H|M|Ricardo Villalobos|Monostereo|Rawax RV 10|12"|€17||https://hardwax.com/89309/ricardo-villalobos/monostereo/
+H|M|Rob & Si|Just Add Water|Evasive 015|12"|€17||https://hardwax.com/89272/rob-and-si/just-add-water/
+H|M|Swayzak|Ping Pong / Skoobar|Rawax Ltd. 011.3|12"|€16||https://hardwax.com/88100/swayzak/ping-pong-skoobar/
+C|M|Konduku|Epe / Spiracle|Nous'klaer Audio|12"|||https://clone.nl/item85398.html
+B|M|a murphy|untitled (dust)||vinyl|||https://amurphy.bandcamp.com/album/untitled-dust
+B|M|Al Wootton|Movements For Four Dancers||vinyl|||https://alwootton.bandcamp.com/album/movements-for-four-dancers
+B|M|Booka Shade|Movements (20th Anniversary Super Deluxe Edition)||vinyl|||https://bookashade.bandcamp.com/album/movements-20th-anniversary-super-deluxe-edition
+B|M|Coaxial System|Brainstorm [Vinyl]||vinyl|||https://diffusereality.bandcamp.com/album/coaxial-system-brainstorm-vinyl
+B|M|Darren Allen|LAZARUS EP||vinyl|||https://underlyingform.bandcamp.com/album/lazarus-ep
+B|M|Demi Riquisimo, Kepler, Naajet, Kamma, PACH, Wilba|SEMID028 - Cafe Gelato||vinyl|||https://demiriquisimo.bandcamp.com/album/disc-1-semid028-cafe-gelato
+B|M|DJ Hell|RX-04LP||vinyl|||https://dbh-music.bandcamp.com/album/rx-04lp
+B|M|Ed Davenport|Archiv: 06-26||vinyl|||https://eddavenport.bandcamp.com/album/archiv-06-26
+B|M|Gecko|GECKO2026||vinyl|||https://dbh-music.bandcamp.com/album/gecko2026
+B|M|Gilles Bock|The Void [TOBAS 007]||vinyl|||https://diffusereality.bandcamp.com/album/gilles-bock-the-void-tobas-007
+B|M|Jorg Kuning|Clun Pearls||vinyl|||https://jorgkuning.bandcamp.com/album/clun-pearls
+B|M|Karjala|Stranger Days EP||vinyl|||https://1250records.bandcamp.com/album/stranger-days-ep
+B|M|Lazo|(RRYTUS16) Velocity||vinyl|||https://lazojohnnydynamic.bandcamp.com/album/rrytus16-velocity
+B|M|Lis Sarroca|RAWAX030LTD||vinyl|||https://dbh-music.bandcamp.com/album/rawax030ltd
+B|M|Progressive Attack|RAWAX069-2||vinyl|||https://dbh-music.bandcamp.com/album/rawax069-2
+B|M|Quico|unterwegs||vinyl|||https://skp069.bandcamp.com/album/unterwegs
+B|M|Santos & Tripmastaz|Combinazione EP [RTCE05]||vinyl|||https://tripmastaz.bandcamp.com/album/santos-tripmastaz-combinazione-ep-rtce05-digital-vinyl
+B|M|Saša Delimar|Figures||vinyl|||https://delimar.bandcamp.com/album/figures
+B|M|serocell|the mandate of heaven||vinyl|||https://serocell.bandcamp.com/album/the-mandate-of-heaven
+B|M|SHMIKESSS|Equanimity||vinyl|||https://shmikesss.bandcamp.com/album/equanimity
+B|M|Sirius A|Eta Aquilae||vinyl|||https://iterationrecordingcorporation.bandcamp.com/album/eta-aquilae
+B|M|Squaric|The Infinite Field [Vinyl]||vinyl|||https://diffusereality.bandcamp.com/album/squaric-the-infinite-field-vinyl
+B|M|Two|Dreaming Spires||vinyl|||https://sealedrecords2.bandcamp.com/album/dreaming-spires
+B|M|VA|Unreleased Territory vol. ∞||vinyl|||https://electricshapes.bandcamp.com/album/unreleased-territory-vol
+B|M|Wex|Sleeper 002||vinyl|||https://wexrecords.bandcamp.com/album/sleeper-002
+J|D|FOEHN / JEROME / BALOO / CARLOSTHINGS / OMAR FAYYAD / ZONE|Sampler Vol 1|Gabu Saudi Arabia|12"|£14.75||https://www.juno.co.uk/products/foehn-jerome-baloo-carlosthings-omar-sampler-vol-1-vinyl/1186920-01/
+J|D|OMRI & RAFAEL / LUKE DUBOSE / ITALOBROS / KRISTIN VELVET|Hot Creations Autumn Sampler 2026|Hot Creations|12"|£14.50||https://www.juno.co.uk/products/omri-rafael-luke-hot-creations-autumn-sampler-2026-vinyl/1188319-01/
+J|D|TIGER STRIPES|A Tiger Never Loses Its Stripes Part 3|Rekids|12"|£13.75||https://www.juno.co.uk/products/tiger-stripes-a-tiger-never-loses-its-stripes-vinyl/1188343-01/
+H|D|Mike Sharon|Trust|Ultra Knites 061|12"|€16||https://hardwax.com/89869/mike-sharon/trust/
+H|D|Omar Fayyad|Perpetual State|Ark To Ashes 010|12"|€18||https://hardwax.com/89628/omar-fayyad/perpetual-state/
+H|D|The Mountain People|The Pleasures All Mine|Mountain People 027|12"|€19.50||https://hardwax.com/07545/the-mountain-people/the-pleasures-all-mine/
+C|D|HAL & Perm|Blisterknistern|Kann|12"||Out of stock|https://clone.nl/item85343.html
+B|D|Bertolucci Jr|Karmic Fuse Box EP||vinyl|||https://bertoluccijr.bandcamp.com/album/karmic-fuse-box-ep
+B|D|Buzz Compass, Gene Hunt|Romantic Dreams EP||vinyl|||https://inhaleexhalerecords.bandcamp.com/album/inex022-buzz-compass-romantic-dreams-ep
+B|D|Coflo|The Unreleased Remixes - Promo (Vinyl only)||vinyl|||https://coflo.bandcamp.com/album/the-unreleased-remixes-promo-vinyl-only
+B|D|Dalo (Simone D'Alonzo)|Bon Vivant||vinyl|||https://dalosimonedalonzo.bandcamp.com/album/bon-vivant
+B|D|Dapayk Solo|(SonderlingBerlin065) Klunkerkranich||vinyl|||https://dapayk.bandcamp.com/album/sonderlingberlin065-klunkerkranich
+B|D|DJ Honesty|Unknown Pleasures EP||vinyl|||https://nospeakers1.bandcamp.com/album/dj-honesty-unknown-pleasures-ep
+B|D|Eloi|LTDBLBL026||vinyl|||https://ltdwlbl.bandcamp.com/album/ltdblbl026
+B|D|Francesca Lombardo|Remembrance||vinyl|||https://francescalombardo1.bandcamp.com/album/remembrance
+B|D|Francesca Lombardo|Horizone||vinyl|||https://francescalombardo1.bandcamp.com/album/horizone
+B|D|Francesca Lombardo|In Your Bass||vinyl|||https://francescalombardo1.bandcamp.com/album/in-your-bass
+B|D|Francesca Lombardo|Inside Out||vinyl|||https://francescalombardo1.bandcamp.com/album/inside-out
+B|D|Francesca Lombardo|Wanna Dance||vinyl|||https://francescalombardo1.bandcamp.com/album/wanna-dance
+B|D|Francesca Lombardo|Let's Make a Party||vinyl|||https://francescalombardo1.bandcamp.com/album/lets-make-a-party
+B|D|Francesca Lombardo, Cassy, Laura Jones, JADE(CA), La Fleur|Remembrance the Remixes||vinyl|||https://francescalombardo1.bandcamp.com/album/remembrance-the-remixes
+B|D|Jan Ketel|Love EP||vinyl|||https://toomanrecords.bandcamp.com/album/jan-ketel-love-ep
+B|D|Jeff The Fool|Ceviche||vinyl|||https://jeffthefool.bandcamp.com/album/ceviche
+B|D|Joe Morris|Some Kind Of Remixes||vinyl|||https://shadesofsoundmusic.bandcamp.com/album/some-kind-of-remixes
+B|D|Kirill Matveev, Nikdo, Adria Duch|Prose of Days, Poetry of the Moment EP [12"]||vinyl|||https://mixcult.bandcamp.com/album/prose-of-days-poetry-of-the-moment-ep-12
+B|D|Lehto|Engira Road||vinyl|||https://lehto.bandcamp.com/album/engira-road
+B|D|Low Tide Records|Low Tide Records 001||vinyl|||https://lowtiderecords1.bandcamp.com/album/low-tide-records-001
+B|D|Marc Meistro|Extended Play Dubs||vinyl|||https://solpowerallstars.bandcamp.com/album/extended-play-dubs
+B|D|Neighbourhood Spy|NEIGHBOURHOOD SPY 2||vinyl|||https://neighbourhoodspy.bandcamp.com/album/neighbourhood-spy-2
+B|D|Neighbourhood Spy|Doomsday||vinyl|||https://neighbourhoodspy.bandcamp.com/album/doomsday
+B|D|Nick Newman|Mastermind||vinyl|||https://manualmusic.bandcamp.com/album/mastermind
+B|D|Overt|Byeffect EP [12"]||vinyl|||https://mixcult.bandcamp.com/album/byeffect-ep-12
+B|D|Rhythm Sinners|Foreign Object||vinyl|||https://rhythmsinners2.bandcamp.com/album/foreign-object
+B|D|RoomToo|Redundant||vinyl|||https://roomtoo.bandcamp.com/album/redundant
+B|D|Santiago Salazar|Bespoke Electrics EP||vinyl|||https://santiagosalazar.bandcamp.com/album/bespoke-electrics-ep
+B|D|Shortlist|Simpler Days (EP)||vinyl|||https://shortlist.bandcamp.com/album/simpler-days-ep
+B|D|Steve Frisco|Brooklyn Warehouse Vol.2 [VINYL ONLY]||vinyl|||https://stevefrisco.bandcamp.com/album/steve-frisco-brooklyn-warehouse-vol-2-vinyl-only
+B|D|Various Artists|Cosmica Blue :Long Player Uno||vinyl|||https://cosmicamusicibz.bandcamp.com/album/cosmica-blue-long-player-uno
+B|D|Xinobi, Vaarwell|Far Away Place (ARYMÉ Remix)||vinyl|||https://xinobi.bandcamp.com/album/xinobi-vaarwell-far-away-place-arym-remix-2
+R|H|6th Borough Project|One Way Or The Other EP|Delusions Of Grandeur (DOG099R)||£13.26|Preorder · 22 Jan|https://www.redeyerecords.co.uk/vinyl/174780-dog099r-6th-borough-project-one-way-or-the-other-ep/
+R|H|Aaron Broomfield|Boomerang|Crown Ruler (CR-002)||£11.80|Out of stock|https://www.redeyerecords.co.uk/vinyl/104713-cr-002-aaron-broomfield-boomerang/
+R|H|Alan Braxe & Fred Falke|Intro (25th Anniversary)|Domino (SMGLR924T)||£17.53|In stock|https://www.redeyerecords.co.uk/vinyl/191626-smglr924t-alan-braxe-and-fred-falke-intro-25th-anniversary/
+R|H|Alcatraz|Giv Me Luv (Sébastien Léger Remix & Jerome Isma-Ae Remix)|Yoshitoshi Recordings (YOSHICLASSIC17)||£12.87|Preorder · 4 Dec|https://www.redeyerecords.co.uk/vinyl/191930-yoshiclassic17-alcatraz-giv-me-luv-s%C3%A9bastien-l%C3%A9ger-remix-and-jerome-isma-ae-remix/
+R|H|Alexander Hope / Kings Of Tomorrow / Black Rascals / Last Rhythm|The Sound of Slip 'n' Slide, Vol. 3|Slip 'n' Slide (SLIPD460)||£12.46|Preorder · 26 Dec|https://www.redeyerecords.co.uk/vinyl/203490-slipd460-alexander-hope-kings-of-tomorrow-black-rascals-last-rhythm-the-sound-of-slip-n-slide-vol-3/
+R|H|Amonita|Uletai|Shanti Mansion (SMR41)||£14.18|Preorder · 11 Dec|https://www.redeyerecords.co.uk/vinyl/199447-smr41-amonita-uletai/
+R|H|Analog Assassins / Elektrik Soul Brothers|Tango Recordings Presents Analog Assassins & Elektrik Soul Brothers|Tango Recordings (TR132)||£12.87|Preorder · 26 Dec|https://www.redeyerecords.co.uk/vinyl/203489-tr132-analog-assassins-elektrik-soul-brothers-tango-recordings-presents-analog-assassins-and-elektrik-soul-brothers/
+R|H|Architectural Featuring Blu Aloe|Mirror#1: Ultrawaves|Mirrors (MIR001)||£13.17|Out of stock|https://www.redeyerecords.co.uk/vinyl/202109-mir001-architectural-featuring-blu-aloe-mirror1-ultrawaves/
+R|H|Balinsky / Javier Carballo|Balinsky / Javier Carballo|Not Normal (NN001)||£6.43|Preorder · 4 Dec|https://www.redeyerecords.co.uk/vinyl/189249-nn001-balinsky-javier-carballo/
+R|H|Barac|Memories Of Our Lives - Yellow Vinyl|Storytellers (STORY005)||£13.61|Preorder · 18 Dec|https://www.redeyerecords.co.uk/vinyl/192861-story005-barac-memories-of-our-lives-yellow-vinyl/
+R|H|Bermani|Don't Be Shy EP|Big Saldo's Chunkers (BSC011)||£13.16|Preorder · 30 Dec|https://www.redeyerecords.co.uk/vinyl/203594-bsc011-bermani-dont-be-shy-ep/
+R|H|Boys' Shorts|What Does It Take To Make These Men Happy? Remixes II|All Sorts (SORT002V2)||£13.45|Preorder · 28 Dec|https://www.redeyerecords.co.uk/vinyl/203559-sort002v2-boys-shorts-what-does-it-take-to-make-these-men-happy?-remixes-ii/
+R|H|Boys' Shorts|What Does It Take To Make These Men Happy? Remixes I|Some Pulp (SORT002V1)||£13.48|Preorder · 27 Dec|https://www.redeyerecords.co.uk/vinyl/203519-sort002v1-boys-shorts-what-does-it-take-to-make-these-men-happy?-remixes-i/
+R|H|Buzz Compass|Romantic Dreams EP|Inhale Exhale Records (INEX022)||£17.32|Preorder · 27 Dec|https://www.redeyerecords.co.uk/vinyl/203551-inex022-buzz-compass-romantic-dreams-ep/
+R|H|Byron The Aquarius|Blackness & Gifted|Skylax (LAX163)||£11.79|In stock|https://www.redeyerecords.co.uk/vinyl/203595-lax163-byron-the-aquarius-blackness-and-gifted/
+R|H|Cam Harrop|Hold On EP|Freq (FREQ001)||£14.38|In stock|https://www.redeyerecords.co.uk/vinyl/202655-freq001-cam-harrop-hold-on-ep/
+R|H|Chaos In The CBD|Midnight In Peckham|Rhythm Section International (RS008)||£13.24|In stock|https://www.redeyerecords.co.uk/vinyl/66480-rs008-chaos-in-the-cbd-midnight-in-peckham/
+R|H|Christian Linder, SMG|Hypnothoughts|Christian Linder Essential Elements (CLEE004)||£13.07|Preorder · 27 Dec|https://www.redeyerecords.co.uk/vinyl/203558-clee004-christian-linder-smg-hypnothoughts/
+R|H|Conflict Bureau|A New Age|Pleasure Promise Records (PPR0017)||£19.94|Preorder · 11 Dec|https://www.redeyerecords.co.uk/vinyl/203501-ppr0017-conflict-bureau-a-new-age/
+R|H|Cornucopia|He Never Lose|Early Morning (EARLY016)||£14.65|Preorder · 27 Dec|https://www.redeyerecords.co.uk/vinyl/203521-early016-cornucopia-he-never-lose/
+R|H|Criminal System|Love Machine|Spasm (SPASM006)||£13.71|Preorder · 28 Dec|https://www.redeyerecords.co.uk/vinyl/203560-spasm006-criminal-system-love-machine/
+R|H|CRYME|Laser Beam Dancer|Seven (SEVEN7013)||£12.21|Out of stock|https://www.redeyerecords.co.uk/vinyl/201067-seven7013-cryme-laser-beam-dancer/
+R|H|Dam Swindle|Open|Heist Recordings (HEISTLP03)|2xLP|£20.04|Preorder · 4 Dec|https://www.redeyerecords.co.uk/vinyl/181327-heistlp03-dam-swindle-open-2lp/
+R|H|Danny Owens|Hot Nights In Ibiza|Venezzia Records (VNZ001)||£17.98|Preorder · 15 Dec|https://www.redeyerecords.co.uk/vinyl/203592-vnz001-danny-owens-hot-nights-in-ibiza/
+R|H|Dav|Tailored Dreams|Jamuse Records (JAMU003)||£13.66|Preorder · 29 Jan|https://www.redeyerecords.co.uk/vinyl/187800-jamu003-dav-tailored-dreams/
+R|H|Diogo|Healiocentric EP|Heion Records (HEION002)||£12.51|Out of stock|https://www.redeyerecords.co.uk/vinyl/200410-heion002-diogo-healiocentric-ep/
+R|H|DJ Rasoul|Flight (Feat Paka Project, Andrew Macari, Natural Rhythm Mixes)|Filter Flow (FFR-001R)||£12.09|Preorder · 22 Jan|https://www.redeyerecords.co.uk/vinyl/198536-ffr-001r-dj-rasoul-flight-feat-paka-project-andrew-macari-natural-rhythm-mixes/
+R|H|DJ Sneak|Music All Around Us|Logistic Records (LOG96)||£28.20|Preorder · 26 Dec|https://www.redeyerecords.co.uk/vinyl/203472-log96-dj-sneak-music-all-around-us/
+R|H|DJ Vandel & Benedetti|Baby Viche EP|Cr.43a (CR-43A003)||£13.89|Out of stock|https://www.redeyerecords.co.uk/vinyl/197321-cr-43a003-dj-vandel-and-benedetti-baby-viche-ep/
+R|H|Dubkasm / Iration Steppas|Babylon Ambush|Partial Records (PRTL7108)||£11.70|Preorder · 30 Dec|https://www.redeyerecords.co.uk/vinyl/203590-prtl7108-dubkasm-iration-steppas-babylon-ambush/
+R|H|Earl Jeffers|The Goose|Melange Records (MEL001)||£12.46|Preorder · 26 Dec|https://www.redeyerecords.co.uk/vinyl/203491-mel001-earl-jeffers-the-goose/
+R|H|Eloi|LTDBLBL026|Limited White Label (LTDBLBL026)||£28.20|Preorder · 4 Dec|https://www.redeyerecords.co.uk/vinyl/203507-ltdblbl026-eloi-ltdblbl026/
+R|H|Ferg|Bubbles EP|The Naked Dance (TND003)||£12.88|In stock|https://www.redeyerecords.co.uk/vinyl/200413-tnd003-ferg-bubbles-ep/
+R|H|Fort Romeau|Be With U|Romantic Gestures (RGV001)||£11.79|Preorder · 4 Dec|https://www.redeyerecords.co.uk/vinyl/200052-rgv001-fort-romeau-be-with-u/
+R|H|Frank Kojo|Remixed (Jazzanova, Siggatunez, Enzo Elia)|Sound Essence (SE002EP)||£15.94|Out of stock|https://www.redeyerecords.co.uk/vinyl/200685-se002ep-frank-kojo-remixed-jazzanova-siggatunez-enzo-elia/
+R|H|Frankie Knuckles Pres. Director's Cut Featuring Jamie Principle|Your Love|Sosure Music (SSMDC007T)||£13.26|Preorder · 4 Dec|https://www.redeyerecords.co.uk/vinyl/188723-ssmdc007t-frankie-knuckles-pres-directors-cut-featuring-jamie-principle-your-love/
+R|H|Franky Rizardo|Shinjuku|High Fashion Music (MS-552)||£14.54|Preorder · 4 Dec|https://www.redeyerecords.co.uk/vinyl/197260-ms-552-franky-rizardo-shinjuku/
+R|H|Fred Ventura|Rewired Vol. 1 EP|Blanco Y Negro (MDMX011)||£21.40|Preorder · 30 Dec|https://www.redeyerecords.co.uk/vinyl/203588-mdmx011-fred-ventura-rewired-vol-1-ep/
+R|H|Fundido Feat. Emma Dufaux|Get A Grip|Dfa Records (DFA2735)||£20.28|Out of stock|https://www.redeyerecords.co.uk/vinyl/196851-dfa2735-fundido-feat-emma-dufaux-get-a-grip/
+R|H|G-ZIP|The Mystic Dog EP|Peach Discs (PEACH030)||£12.85|Out of stock|https://www.redeyerecords.co.uk/vinyl/201340-peach030-g-zip-the-mystic-dog-ep/
+R|H|Gringo / Francisco Ruiz-Tagle / Double Dipp|MBK004|Minimal Brooklyn (MBK004)||£15.95|In stock|https://www.redeyerecords.co.uk/vinyl/200101-mbk004-gringo-francisco-ruiz-tagle-double-dipp-mbk004/
+R|H|Ilija Rudman|Danceteria (Charles Webster Mixes)|Imogen Recordings (IMO021)||£14.56|In stock|https://www.redeyerecords.co.uk/vinyl/202920-imo021-ilija-rudman-danceteria-charles-webster-mixes/
+R|H|Infinity Plus One|Strong Together EP|Carpet & Snares Records (CARPETANDFRIENDS01)||£13.20|In stock|https://www.redeyerecords.co.uk/vinyl/195804-carpetandfriends01-infinity-plus-one-strong-together-ep/
+R|H|Ivan Smagghe Presents…Various Artists|The Sound Of Love International #008|Love International X Test Pressing (LITPLP008)|2x12"|£29.64|Preorder · 4 Dec|https://www.redeyerecords.co.uk/vinyl/196207-litplp008-ivan-smagghe-presents%E2%80%A6various-artists-the-sound-of-love-international-008-2x12/
+R|H|Janeret|Mantrax EP|Orizon (ORIZON001)||£11.80|Preorder · 29 Jan|https://www.redeyerecords.co.uk/vinyl/182352-orizon001-janeret-mantrax-ep/
+R|H|John Beltran|Amemos (Let's Love)|Motorcity Wine Recordings (MCWR024)|7"|£10.90|In stock|https://www.redeyerecords.co.uk/vinyl/202315-mcwr024-john-beltran-amemos-lets-love-7/
+R|H|Johnny Darkos|In Brazil|G.a.m.m (GAMM212)||£14.82|Preorder · 30 Dec|https://www.redeyerecords.co.uk/vinyl/203564-gamm212-johnny-darkos-in-brazil/
+R|H|Joint4Nine|Awesome 84 EP|Nomada Records (NMD043)||£12.50|Preorder · 27 Dec|https://www.redeyerecords.co.uk/vinyl/203537-nmd043-joint4nine-awesome-84-ep/
+R|H|Kambo Super Sound / Don Papa Meets DJ Sotofett|AMFIBIA-30|Sex Tags Amfibia (AMFIBIA-30)||£5.82|Out of stock|https://www.redeyerecords.co.uk/vinyl/112322-amfibia-30-kambo-super-sound-don-papa-meets-dj-sotofett/
+R|H|Karjala|Stranger Days EP|1250 (1250-001)||£13.61|Preorder · 26 Dec|https://www.redeyerecords.co.uk/vinyl/203499-1250-001-karjala-stranger-days-ep/
+R|H|Kenny Dickenson ft. Cate Kennan|Rubber Bandit|Soft Rock For Hard Times (SR4HT08)||£15.26|Preorder · 27 Dec|https://www.redeyerecords.co.uk/vinyl/203522-sr4ht08-kenny-dickenson-ft-cate-kennan-rubber-bandit/
+R|H|KLÉO|Cosmic Repair|Call 4 Rhythm (C4R003)||£12.92|Preorder · 26 Dec|https://www.redeyerecords.co.uk/vinyl/203487-c4r003-kl%C3%A9o-cosmic-repair/
+R|H|Kyle Hall|About The Focus EP|Forget The Clock (FTC13)||£20.26|Preorder · 2 Dec|https://www.redeyerecords.co.uk/vinyl/203477-ftc13-kyle-hall-about-the-focus-ep/
+R|H|Lance Desardi|Live Trax Vol. 1|Legwork (LWK14)||£13.92|Preorder · 5 Feb|https://www.redeyerecords.co.uk/vinyl/191083-lwk14-lance-desardi-live-trax-vol-1/
+R|H|Lance Desardi|Live Trax Vol. 2|Legwork (LWK16)||£13.26|Preorder · 5 Feb|https://www.redeyerecords.co.uk/vinyl/197713-lwk16-lance-desardi-live-trax-vol-2/
+R|H|Len Lewis & Magnus Asberg|Disconnected / As If|Romana Records (RR007)||£12.50|Preorder · 26 Dec|https://www.redeyerecords.co.uk/vinyl/203504-rr007-len-lewis-and-magnus-asberg-disconnected-as-if/
+R|H|Malik Kassim-Retromigration|Berg EP (Incl. Ben Hixon Remix, Ft. Zopelar)|Addictive Pleasure Real Healing (APRH009)||£13.16|Preorder · 30 Dec|https://www.redeyerecords.co.uk/vinyl/203574-aprh009-malik-kassim-retromigration-berg-ep-incl-ben-hixon-remix-ft-zopelar/
+R|H|Marian Tone & Arcadehead|Rare Birds|The Outer Edge / 1st Floor Records (EDGE-048)||£14.57|Preorder · 27 Dec|https://www.redeyerecords.co.uk/vinyl/203552-edge-048-marian-tone-and-arcadehead-rare-birds/
+R|H|Marko Nastic & Bosko Balos Present Mooshoo Clan|A Journey To Hyperspace Pt. 2|Easy Tiger (ET006-2)||£13.28|Preorder · 5 Dec|https://www.redeyerecords.co.uk/vinyl/202815-et006-2-marko-nastic-and-bosko-balos-present-mooshoo-clan-a-journey-to-hyperspace-pt-2/
+R|H|Masarima|Freak Like U|Clone Royal Oak (ROYAL048)||£13.17|Out of stock|https://www.redeyerecords.co.uk/vinyl/116976-royal048-masarima-freak-like-u/
+R|H|Melchior Sultana|Loyalty Over Relevance|Oath (OATH032)||£31.08|Preorder · 27 Dec|https://www.redeyerecords.co.uk/vinyl/203544-oath032-melchior-sultana-loyalty-over-relevance/
+R|H|Melodious Myles & Bo|Odyssey Love|Vh (VH-001)||£17.16|Preorder · 4 Dec|https://www.redeyerecords.co.uk/vinyl/199367-vh-001-melodious-myles-and-bo-odyssey-love/
+R|H|Mike Dunn, Roy Davis, Jr, Jamie 3:26 & Danou P|With Love EP|Rima Records (RIMA-001)||£22.83|In stock|https://www.redeyerecords.co.uk/vinyl/187139-rima-001-mike-dunn-roy-davis-jr-jamie-3-26-and-danou-p-with-love-ep/
+R|H|Misty Lane|Energy|Dark Entries (DE-334)||£15.58|In stock|https://www.redeyerecords.co.uk/vinyl/182848-de-334-misty-lane-energy/
+R|H|Mr. Fingers|Around The Sun Pt.2|Alleviated (ML9019-BLACK-VINYL)|2xLP|£24.80|Preorder · 4 Dec|https://www.redeyerecords.co.uk/vinyl/161536-ml9019-black-vinyl-mr-fingers-around-the-sun-pt-2-2-x-lp/
+R|H|Myrdal|Universological|Vodkast (VODKAST-006)||£7.91|Out of stock|https://www.redeyerecords.co.uk/vinyl/202746-vodkast-006-myrdal-universological/
+R|H|O'Malley|Life On The Waves EP|Silky Beats (SILKYBEATS005)||£13.20|In stock|https://www.redeyerecords.co.uk/vinyl/189126-silkybeats005-omalley-life-on-the-waves-ep/
+R|H|OVERMONO|GOOD LIES (Black Vinyl)|Xl Recordings (XL1300LP)||£23.40|Preorder · 4 Dec|https://www.redeyerecords.co.uk/vinyl/157902-xl1300lp-overmono-good-lies-black-vinyl/
+R|H|Pancratio|Be Yourself|Faith Beat (FAITHBEAT-15)||£13.63|Preorder · 18 Dec|https://www.redeyerecords.co.uk/vinyl/198748-faithbeat-15-pancratio-be-yourself/
+R|H|Pennyy|Espresso Brodie|Purple Print (PRP024)||£12.22|Preorder · 4 Dec|https://www.redeyerecords.co.uk/vinyl/197205-prp024-pennyy-espresso-brodie/
+R|H|Pierre Marty, Hustache|First Contact EP|Mirador Records (MIRA001)||£15.16|Preorder · 18 Dec|https://www.redeyerecords.co.uk/vinyl/203517-mira001-pierre-marty-hustache-first-contact-ep/
+R|H|Planet Funk & G.Pal|Shanti Remixes|Shanti Mansion (SMR40)||£13.89|Preorder · 4 Dec|https://www.redeyerecords.co.uk/vinyl/193368-smr40-planet-funk-and-g-pal-shanti-remixes/
+R|H|PQM|You Are Sleeping Remixes|Yoshitoshi Recordings (YOSHICLASSIC5)||£12.48|Preorder · 4 Dec|https://www.redeyerecords.co.uk/vinyl/178892-yoshiclassic5-pqm-you-are-sleeping-remixes/
+R|H|Premature Wig|Odnangos EP|Tancido (TNCD007)||£12.24|Preorder · 4 Dec|https://www.redeyerecords.co.uk/vinyl/185692-tncd007-premature-wig-odnangos-ep/
+R|H|Primi|Love|Keys Of Live (LIFE-32)||£9.16|In stock|https://www.redeyerecords.co.uk/vinyl/202744-life-32-primi-love/
+R|H|PRÂSLEA|Habitual Psychosis EP|Spacebased Recordings (SPBA003)||£13.61|Preorder · 8 Jan|https://www.redeyerecords.co.uk/vinyl/197843-spba003-pr%C3%A2slea-habitual-psychosis-ep/
+R|H|Ramos|Distant Universe|Bloop Recordings (BLOOP029)||£12.51|In stock|https://www.redeyerecords.co.uk/vinyl/197151-bloop029-ramos-distant-universe/
+R|H|S'Express|Intercourse (Sunset Vinyl)|Demon Records (DEMREC1254)||£23.40|Preorder · 26 Dec|https://www.redeyerecords.co.uk/vinyl/203473-demrec1254-sexpress-intercourse-sunset-vinyl/
+R|H|Sasha Pervukhin|Destroyed Illusions LP|Nataraja (NATARAJA108)||£17.33|Out of stock|https://www.redeyerecords.co.uk/vinyl/184878-nataraja108-sasha-pervukhin-destroyed-illusions-lp/
+R|H|Snad|Bubblescope|Smallville Records (SMALLVILLE67)||£13.87|In stock|https://www.redeyerecords.co.uk/vinyl/178351-smallville67-snad-bubblescope/
+R|H|Soufflé Caramel|Club De Jazz|Aurore 404 (A404005)||£13.19|Out of stock|https://www.redeyerecords.co.uk/vinyl/197985-a404005-souffl%C3%A9-caramel-club-de-jazz/
+R|H|Soulsearcher|Feelin' Love (Incl. RUZE & Chesster, Dr Packer, Ian Carey & Soulsearcher Remixes)|Soulfuric Deep (SFDD094)||£12.48|Preorder · 4 Dec|https://www.redeyerecords.co.uk/vinyl/198322-sfdd094-soulsearcher-feelin-love-incl-ruze-and-chesster-dr-packer-ian-carey-and-soulsearcher-remixes/
+R|H|Stacy Kidd Featuring Peven Everett|Body Jerkin'|South Street (SOUTH012)||£12.48|Preorder · 4 Dec|https://www.redeyerecords.co.uk/vinyl/169335-south012-stacy-kidd-featuring-peven-everett-body-jerkin/
+R|H|Strange Shadows|Dance With Me / Tell Me Why|Strange Shadows Recordings (SSR001)||£17.98|Preorder · 15 Dec|https://www.redeyerecords.co.uk/vinyl/203567-ssr001-strange-shadows-dance-with-me-tell-me-why/
+R|H|Teak Makei|Home Is Where The Funk Is|Slam Duncs (SLAMS002)||£13.20|In stock|https://www.redeyerecords.co.uk/vinyl/197681-slams002-teak-makei-home-is-where-the-funk-is/
+R|H|The CJP Band|Pushing Up|Supa Jams (SJAM12004)||£18.70|Preorder · 11 Dec|https://www.redeyerecords.co.uk/vinyl/203557-sjam12004-the-cjp-band-pushing-up/
+R|H|The Mountain People|The Pleasures All Mine|Mountain People (MOUNTAIN027)||£13.19|Out of stock|https://www.redeyerecords.co.uk/vinyl/189583-mountain027-the-mountain-people-the-pleasures-all-mine/
+R|H|Tolga Top|Voyager EP|Obrani Records (OBRANI003)||£9.16|Preorder · 4 Dec|https://www.redeyerecords.co.uk/vinyl/86004-obrani003-tolga-top-voyager-ep/
+R|H|Two Faith|?? / The Current (Ron Trent Mixes)|Rush Hour (RH-STORE-JPN-14)||£12.65|In stock|https://www.redeyerecords.co.uk/vinyl/202170-rh-store-jpn-14-two-faith-??-the-current-ron-trent-mixes/
+R|H|Two Shell|Infinite Now|Young (YO509LP)||£19.89|In stock|https://www.redeyerecords.co.uk/vinyl/198347-yo509lp-two-shell-infinite-now/
+R|H|V.B.Kühl|Home Is Where The Cruise Is EP|Slam Duncs (SLAMS003)||£13.20|In stock|https://www.redeyerecords.co.uk/vinyl/202506-slams003-v-b-k%C3%BChl-home-is-where-the-cruise-is-ep/
+R|H|Various|Eclectic Journey|Durite Records (DUR002)||£13.72|Preorder · 4 Dec|https://www.redeyerecords.co.uk/vinyl/182794-dur002-eclectic-journey-va/
+R|H|Various|Electrik Pulse Vol.2|Durite Records (DUR003)||£13.63|Preorder · 4 Dec|https://www.redeyerecords.co.uk/vinyl/189348-dur003-electrik-pulse-vol-2-va/
+R|H|Various|The Ron Trent Collection Vol.2|Nite Grooves (KNGV002)||£12.46|Preorder · 4 Dec|https://www.redeyerecords.co.uk/vinyl/198897-kngv002-the-ron-trent-collection-vol-2-va/
+R|H|Various|Bondage Games Part 11: Aquilae|Bondage-Music (BOND12084-5)||£12.78|Preorder · 27 Dec|https://www.redeyerecords.co.uk/vinyl/203553-bond12084-5-v-a-bondage-games-part-11-aquilae/
+R|H|Various|MECH03|Méchante Recordings (MECH03)||£13.63|Preorder · 5 Feb|https://www.redeyerecords.co.uk/vinyl/201444-mech03-various-mech03/
+R|H|Various|Friends Of The Deep Part 2|Deep Inspiration Show Records (DISRWAX011)||£13.61|Preorder · 26 Dec|https://www.redeyerecords.co.uk/vinyl/203498-disrwax011-various-friends-of-the-deep-part-2/
+R|H|Various Artists|BASS CULTURE 81|Bass Culture (BCR081)||£13.04|Preorder · 28 Dec|https://www.redeyerecords.co.uk/vinyl/203561-bcr081-various-artists-bass-culture-81/
+R|H|Various Artists|CDFT004|Cedofeita Records (CDFT004)||£13.89|In stock|https://www.redeyerecords.co.uk/vinyl/191412-cdft004-cedofeita-records-various-artists-cdft004/
+R|H|Various Artists|Silky Beats EP #6|Silky Beats (SILKYBEATS006)||£13.19|Out of stock|https://www.redeyerecords.co.uk/vinyl/195898-silkybeats006-silky-beats-ep-6-va/
+R|H|Various Artists|Colleen 'Cosmo' Murphy Presents 'Balearic Breakfast'|Heavenly Recordings (HVNLP243)|2x12"|£29.48|In stock|https://www.redeyerecords.co.uk/vinyl/200729-hvnlp243-various-artists-colleen-cosmo-murphy-presents-balearic-breakfast-2x12/
+R|H|Various Artists|Edita Vol. 6||Edita (EDITAVINYL06)|£18.15|Preorder · 11 Dec|https://www.redeyerecords.co.uk/vinyl/203495-editavinyl06-various-artists-edita-vol-6/
+R|H|Various Artists|Form Is Emptiness|Fuzzy Blanket Recordings (FZB003)||£15.40|Preorder · 22 Jan|https://www.redeyerecords.co.uk/vinyl/198419-fzb003-various-artists-form-is-emptiness/
+R|H|Wax|11110|Wax (11110)||£11.79|In stock|https://www.redeyerecords.co.uk/vinyl/196899-11110-wax-11110/
+R|H|Yoofee|Green Eyes|Casa Voyager (CVR02)||£14.27|In stock|https://www.redeyerecords.co.uk/vinyl/200840-cvr02-yoofee-green-eyes/
+B|E|Adam Freeland & Duncan Forbes|The Pleasure EP||vinyl|||https://adamfreeland.bandcamp.com/album/the-pleasure-ep
+B|E|Adrian Marth|Future Art||vinyl|||https://krirecords.bandcamp.com/album/future-art
+B|E|Aili & Orson|Care Wa Doko?||vinyl|||https://aili-orson.bandcamp.com/album/care-wa-doko
+B|E|Analogous Doom|Memoir of a Hydronaut||vinyl|||https://magicplace.bandcamp.com/album/memoir-of-a-hydronaut
+B|E|Art of 3|Art of 3||vinyl|||https://rustyps.bandcamp.com/album/art-of-3
+B|E|Bermani|Don't Be Shy EP||vinyl|||https://sallyc.bandcamp.com/album/dont-be-shy-ep
+B|E|Claus Fuss|RAR011 Lãuft!||vinyl|||https://clausfuss.bandcamp.com/album/rar011-la-uft
+B|E|Correlations|SIGNAL SOUND||vinyl|||https://correlations1.bandcamp.com/album/signal-sound
+B|E|Datasal|HNRLP037: Ormen||vinyl|||https://hoganordrekords.bandcamp.com/album/hnrlp037-ormen
+B|E|District 313|EP03||vinyl|||https://district313.bandcamp.com/album/ep03
+B|E|Fasme|Phantoms||vinyl|||https://aliencommunications.bandcamp.com/album/phantoms
+B|E|Funk D'Void|RMCE033||vinyl|||https://dbh-music.bandcamp.com/album/rmce033
+B|E|INSIK|TRIGRAMS||vinyl|||https://insik.bandcamp.com/album/trigrams
+B|E|kanekhw|Open Boat EP||vinyl|||https://kanekhw.bandcamp.com/album/open-boat-ep
+B|E|Laurent Pernice|Old Beloved Creatures EP||vinyl|||https://relicrec.bandcamp.com/album/laurent-pernice-old-beloved-creatures-ep
+B|E|Mike Parker|Emanating Signals||vinyl|||https://000000records.bandcamp.com/album/emanating-signals
+B|E|MystesSystem|Stranded II||vinyl|||https://magicplace.bandcamp.com/album/stranded-ii
+B|E|Overload Liverpool|OVRLPL003||vinyl|||https://overloadliverpool.bandcamp.com/album/ovrlpl003
+B|E|Quebec Connection|Bonjour Expo||vinyl|||https://eremiticarecords.bandcamp.com/album/bonjour-expo
+B|E|Ro2|Helecho Dub 26||vinyl|||https://marasmlabel.bandcamp.com/album/helecho-dub-26
+B|E|Rogue FX|Corporate World||vinyl|||https://roguefx.bandcamp.com/album/corporate-world
+B|E|St. David & Wildbox|CX-01||vinyl|||https://dbh-music.bandcamp.com/album/cx-01
+B|E|Various Artists|VIBRACID 6 · ARMAGEDÓN||vinyl|||https://cosmictribe.bandcamp.com/album/vibracid-6-armaged-n
+B|E|Vera Logdanidi|To All That We Lose And All We Fight For - Remixes EP||vinyl|||https://rhythmburo.bandcamp.com/album/rb014-vera-logdanidi-to-all-that-we-lose-and-all-we-fight-for-remixes-ep
+R|T|Trelik|Changeling|Trelik (TR-01)||£14.02|Preorder · 29 Jan|https://www.redeyerecords.co.uk/vinyl/198711-tr-01-changeling/
+R|T|Clone Aqualung Series|Der Zyklus|Clone Aqualung Series (CAL003)||£13.16|Preorder · 4 Dec|https://www.redeyerecords.co.uk/vinyl/47971-cal003-der-zyklus/
+R|T|Wax|Wax|Wax (60006)||£11.79|In stock|https://www.redeyerecords.co.uk/vinyl/104421-60006-wax/
+R|T|Wax|Wax 30003|Wax (30003)||£11.79|In stock|https://www.redeyerecords.co.uk/vinyl/37630-30003-wax-30003/
+R|T|Arts|Unbalance|Arts (ARTSCOLLECTIVE014)||£11.35|Preorder · 4 Dec|https://www.redeyerecords.co.uk/vinyl/81282-artscollective014-unbalance/
+R|H|Unknown Artist|PVC08|Pvc Records (PVC08)||£11.10|In stock|https://www.redeyerecords.co.uk/vinyl/192131-pvc08-unknown-pvc08/
+R|H|Unknown Artist|CFR001 EP|Certifried Records (CFR001)||£10.42|Out of stock|https://www.redeyerecords.co.uk/vinyl/200462-cfr001-unknown-cfr001-ep/
